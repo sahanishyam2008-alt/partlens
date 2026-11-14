@@ -1,0 +1,13 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const source=fs.readFileSync('dist/app.js','utf8');
+const functions=source.slice(source.indexOf('function deduplicate'),source.indexOf('function render()'));
+const context={};vm.createContext(context);vm.runInContext(functions,context);
+assert.equal(context.opportunity(40,46,1000),6000);
+assert.equal(context.opportunity(46,40,1000),null);
+assert.equal(context.opportunity(40,46,-1),null);
+assert.equal(context.deduplicate([{id:'A'},{id:'A'},{id:'B'}]).length,2);
+assert.equal(context.plannerCost(40,48,10000).recurring,466);
+assert.equal(context.plannerCost(65,78,10000).recurring,521);
+assert.equal(context.plannerCost(40,48,10000).allocation,12);
+assert.equal(context.plannerCost(40,48,0),null);
+console.log('8 arithmetic, deduplication and invalid-input checks passed');
