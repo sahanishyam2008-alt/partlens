@@ -59,3 +59,11 @@ The existing private hosted demo is managed separately; pushing to GitHub does n
 On `codex/3d-laptop`, first build rotate → explode → select SSD → show existing source records. Preserve the current app as a fallback. Expand selectable 3D objects to the remaining assemblies after that path works.
 
 Never commit API keys, credentials or confidential supplier data.
+
+## Combined workspace branch
+
+This independent implementation combines the dark navy/blue direction and evidence-review patterns observed in the Replit reference with the original 19-category assembly explorer and configuration planner. The Replit application's source code was not provided or copied.
+
+Added `dist/combined.css` and `dist/combined.js`: reconciliation queue, attribute comparison, linked transactions, reasoned decisions and local audit history; reconciled spend and weighted prices; supplier summary; future sourcing scenarios and local scenario storage. Rejected and unmatched rows stay visible but do not enter reconciled totals. Revoking an SSD mapping blocks its comparison and sourcing scenario.
+
+Suggestion scores and source approvals are seeded demo data. They are not live AI output. Audit history is local browser storage, not a secure multiuser audit log. Three-dimensional work remains on the separate `codex/3d-laptop` branch.
