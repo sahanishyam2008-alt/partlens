@@ -25,3 +25,6 @@ One stylesheet (`dist/styles.css`) owns surfaces, semantic colors, spacing, radi
 
 ## Checks
 Verify text contrast, 375px/768px/1440px layouts, long part identifiers, focused controls, selected states, modal dismissal, camera controls and financial invariants. Do not claim formal WCAG certification from these checks.
+
+## Frontend refinement
+Keep the purple/black identity. Use an open, horizontal procurement workbench rather than a sidebar and repeated cards. The explorer joins a neutral 3D stage to a charcoal component inspector. Reconciliation pairs a ledger with an evidence sheet; suppliers use a full-width ledger; configuration pairs a two-column option form with an itemized cost estimate; sourcing uses a compact assumptions form and open result sheet. Purple marks selection, key actions and financial results. No decorative UI gradients or animation. Screen artwork is flat black with a purple rule. Keep original data, source lineage, calculations, approval rules, storage and all controls.
