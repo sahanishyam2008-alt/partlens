@@ -1,0 +1,11 @@
+{
+  "name": "partlens-3d-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "prepare": "node scripts/prepare-vendor.cjs",
+    "test": "node check.cjs",
+    "start": "python3 -m http.server 5175 --directory dist"
+  },
+  "dependencies": { "three": "0.180.0" }
+}

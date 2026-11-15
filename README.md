@@ -67,3 +67,15 @@ This independent implementation combines the dark navy/blue direction and eviden
 Added `dist/combined.css` and `dist/combined.js`: reconciliation queue, attribute comparison, linked transactions, reasoned decisions and local audit history; reconciled spend and weighted prices; supplier summary; future sourcing scenarios and local scenario storage. Rejected and unmatched rows stay visible but do not enter reconciled totals. Revoking an SSD mapping blocks its comparison and sourcing scenario.
 
 Suggestion scores and source approvals are seeded demo data. They are not live AI output. Audit history is local browser storage, not a secure multiuser audit log. Three-dimensional work remains on the separate `codex/3d-laptop` branch.
+
+## Actual 3D viewer
+
+`dist/viewer3d.js` creates a procedural Three.js mesh model with separate assemblies, depth, rear lid, underside, keyboard keys, board parts, cooling fans and heat pipes. OrbitControls provides true camera rotation, zoom and pan. An explode slider separates assemblies. Mesh raycasting selects the existing canonical component category and opens its financial details.
+
+The model is independently authored to follow the visible Replit reference's detailed laptop direction; the Replit source/assets were not supplied or reused. Geometry is illustrative, not manufacturer CAD or proof of exact part fit. WebGL and hardware acceleration are required. The component catalog and cost UI remain usable if WebGL is unavailable.
+
+Three.js 0.180.0 and official OrbitControls are vendored under `dist/vendor/` with the MIT license. No CDN or API key is needed for the viewer. `codex/combined-3d` is separate from the prior combined draft.
+
+### Run the 3D branch
+
+Install Node.js and Python 3. Run `npm install` once; its prepare step copies the pinned Three.js package into the static viewer assets, including the license. Then run `npm start` and open http://localhost:5175. Run `npm test` for the financial/reconciliation checks. Generated vendor files and node_modules are not committed to GitHub. The deployed preview includes the prepared vendor files.
