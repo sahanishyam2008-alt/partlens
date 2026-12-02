@@ -96,4 +96,4 @@ Public product names used in a few test fixtures come from iFixit and Framework.
 
 ## Project background
 
-Created by Shyam Sahani as a student project exploring procurement, financial analysis and product development. Developed with AI-assisted coding and testing. The focus is the path from source records to reviewable financial conclusions.
+Made by Debanshi Dey and Shyam Sahani as a student project exploring procurement, financial analysis and product development. Developed with AI-assisted coding and testing. The focus is the path from source records to reviewable financial conclusions.
