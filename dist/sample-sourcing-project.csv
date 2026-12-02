@@ -1,0 +1,7 @@
+SKU,Description,Vendor,Qty,Unit Cost
+SSD-512-A,512GB NVMe SSD Rev R1,Sample Factory Supplier,100,40.00
+SSD-512-A,512GB NVMe SSD Rev R1,Sample Service Supplier,20,46.00
+SSD-512-A,2TB NVMe SSD Rev R1,Sample Different Capacity Supplier,10,90.00
+RAM-16-A,16GB DDR5-5600 SODIMM Rev R2,Sample Factory Supplier,50,48.00
+RAM-16-A,16GB DDR5-5600 SODIMM Rev R2,Sample Service Supplier,10,52.00
+BAT-72-A,72 Wh battery,Sample Power Supplier,5,39.00

@@ -1,0 +1,7 @@
+purchase_id,part_number,description,supplier,quantity,unit_price,currency,unit
+SAMPLE-001,SYN-SSD512-R1,512 GB NVMe SSD,Sample Circuit Supply,100,40.00,USD,each
+SAMPLE-002,SYN-SSD512-R1,512 GB NVMe SSD,Sample Service Components,20,46.00,USD,each
+SAMPLE-003,SYN-RAM16-R2,16 GB DDR5 memory,Sample Circuit Supply,50,48.00,USD,each
+SAMPLE-004,,Wi-Fi 6E module,Sample Radio Systems,30,22.00,USD,each
+SAMPLE-005,SYN-BATTERY-R1,Battery pack,Sample Power Supply,25,29.00,USD,each
+SAMPLE-006,UNKNOWN-CBL-77,Unidentified cable,Sample Other Devices,10,7.00,USD,each

@@ -3,6 +3,10 @@ node_modules/
 .env
 .env.*
 !.env.example
-.openai/
 outputs/
 *.tar.gz
+*.zip
+/*-preview.png
+/purchases-preview.png
+dist/vendor/
+test-data/results.json

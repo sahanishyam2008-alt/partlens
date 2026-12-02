@@ -1,0 +1,17 @@
+{
+  "name": "partlens",
+  "private": true,
+  "version": "0.2.0",
+  "scripts": {
+    "prepare": "node scripts/prepare-vendor.cjs",
+    "test": "node check.cjs && node check-purchases.cjs && node backtest.cjs",
+    "start": "python3 -m http.server 5175 --directory dist"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "description": "Browser-local laptop procurement analytics with CSV review, supplier comparisons and an illustrative 3D explorer.",
+  "engines": {
+    "node": ">=20"
+  }
+}
