@@ -1,7 +1,15 @@
 # Contributing
 
-Keep the synthetic-data label visible. Financial results must be computed from explicit inputs, with source rows and exclusions available. Unknown costs must remain unknown, and warranty claims must not be added to purchase spend.
+Use a feature branch and a pull request. Keep changes focused and preserve source records, review decisions, and explicit financial assumptions.
 
-Run `node check.cjs`, test changed interactions in a browser, and explain the behavior and validation in each pull request. Use a feature branch rather than pushing directly to main.
+```sh
+npm ci
+npm test
+npm start
+```
 
-For the 3D milestone, preserve selected component IDs and cost logic while replacing only the schematic viewer. Exact engineering compatibility, live procurement quotes, and autonomous substitution remain out of scope.
+Test changed interactions in a browser. For CSV changes, add a fixture and expected results to `test-data/manifest.json`; the source total should be calculated independently. For financial changes, verify pending/rejected exclusions and revoked approvals.
+
+Never commit credentials or real confidential purchasing data. Keep samples fictional and document public-name sources. Category matching must not be presented as exact engineering compatibility, and scenarios must not be presented as realized savings.
+
+The interface must distinguish uploaded project data from synthetic demonstrations. Maintain keyboard-accessible controls, visible labels, source lineage, and usable behavior if WebGL is unavailable.

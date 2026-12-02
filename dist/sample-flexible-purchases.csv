@@ -1,0 +1,7 @@
+SKU,Item Description,Vendor,Qty,Unit Cost
+SAMSUNG-990-2TB,Samsung 990 PRO 2TB NVMe SSD,Sample Storage Vendor,10,$120.00
+CRUCIAL-DDR5-32,Crucial DDR5 32GB RAM,Sample Memory Vendor,8,80.00
+AX211-6E,Intel Wi-Fi 6E module,Sample Wireless Vendor,12,22.00
+BAT-72WH,72 Wh laptop battery,Sample Power Vendor,5,39.00
+KIT-MIXED,SSD and RAM upgrade kit,Sample Kit Vendor,2,180.00
+UNKNOWN-123,Unknown laptop part,Sample Other Vendor,3,7.00
